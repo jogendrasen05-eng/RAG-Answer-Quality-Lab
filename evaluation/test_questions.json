@@ -1,0 +1,619 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is machine learning in basic terms?",
+    "topic": "Machine Learning Fundamentals",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_intro_what_is_ml.txt"
+    ],
+    "reference_answer": "Machine learning is the process of training a piece of software, called a model, using data so it can make useful predictions or generate content such as text, images, audio, or video.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q002",
+    "question": "What is supervised learning and what are its two most common use cases?",
+    "topic": "Supervised Learning",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_intro_what_is_ml.txt",
+      "google_intro_supervised_learning.txt"
+    ],
+    "reference_answer": "Supervised learning trains models on labeled examples containing both input features and known target labels so the model can predict outcomes on unseen data. Its two most common use cases are regression (predicting numeric values) and classification (predicting discrete categories).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q003",
+    "question": "What distinguishes a regression problem from a classification problem?",
+    "topic": "Supervised Learning",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_supervised_learning_linear_regression.pdf",
+      "google_intro_what_is_ml.txt"
+    ],
+    "reference_answer": "In a regression problem, the target variable to predict is continuous (a numeric value, such as house price or rainfall amount), whereas in a classification problem, the target variable takes only a small number of discrete category values.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q004",
+    "question": "What is unsupervised learning?",
+    "topic": "Unsupervised Learning",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_intro_what_is_ml.txt",
+      "cs229_kmeans_clustering.pdf"
+    ],
+    "reference_answer": "Unsupervised learning aims to identify meaningful patterns in unlabeled data (where input features are given without target labels), commonly using techniques like clustering to group similar data points.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q005",
+    "question": "What are features and labels in a supervised learning dataset?",
+    "topic": "Supervised Learning",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_intro_supervised_learning.txt",
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "Features are the input values a supervised model uses to make predictions, while the label (target variable) is the answer or value the model is trying to predict. Examples containing both features and a label are called labeled examples.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q006",
+    "question": "What is the cost function minimized in ordinary least squares linear regression?",
+    "topic": "Linear Regression",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "Ordinary least squares linear regression minimizes the least-squares cost function J(theta) = (1/2) * sum over i of (h_theta(x^(i)) - y^(i))^2, measuring how close predicted outputs are to target values.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q007",
+    "question": "What is the sigmoid (logistic) function used in logistic regression?",
+    "topic": "Logistic Regression",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "The logistic or sigmoid function is g(z) = 1 / (1 + e^(-z)). It smoothly maps real-valued inputs into the interval (0, 1), making h_theta(x) = g(theta^T x) suitable for modeling binary class probabilities.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q008",
+    "question": "What is the difference between binary classification and multiclass classification?",
+    "topic": "Classification",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_intro_what_is_ml.txt",
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "Binary classification models output one of two discrete classes (such as positive/negative or spam/not-spam), whereas multiclass classification models choose among more than two discrete categories.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q009",
+    "question": "What is a classification threshold?",
+    "topic": "Classification",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_thresholding_confusion_matrix.txt"
+    ],
+    "reference_answer": "A classification threshold is a cutoff probability value used to convert a classifier's continuous score (between 0 and 1) into a discrete class decision: scores above the threshold are assigned to the positive class and lower scores to the negative class.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q010",
+    "question": "What is overfitting in machine learning?",
+    "topic": "Overfitting and Underfitting",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_overfitting.txt",
+      "cs229_learning_theory.pdf"
+    ],
+    "reference_answer": "Overfitting occurs when a model matches or memorizes the training set too closely—including noise or spurious patterns—so that it achieves low training error but generalizes poorly on new, unseen data.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q011",
+    "question": "What is underfitting in machine learning?",
+    "topic": "Overfitting and Underfitting",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_overfitting.txt",
+      "cs229_bias_variance_overfitting.pdf",
+      "cs229_learning_theory.pdf"
+    ],
+    "reference_answer": "Underfitting happens when a model is too simple (high bias) to capture the underlying structure in the data, causing it to perform poorly even on the training data itself.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q012",
+    "question": "Why should a dataset be divided into training, validation, and test sets?",
+    "topic": "Train-Test Split",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_dividing_datasets.txt",
+      "sklearn_cross_validation.txt"
+    ],
+    "reference_answer": "Splitting prevents evaluating a model on the same data it memorized. The training set fits the model, the validation set evaluates iterations during hyperparameter/feature tuning, and the separate test set provides an unbiased final check on unseen data.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q013",
+    "question": "What are the four outcomes in a binary confusion matrix?",
+    "topic": "Model Evaluation",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_thresholding_confusion_matrix.txt",
+      "cs229_evaluation_metrics.pdf"
+    ],
+    "reference_answer": "The four outcomes are True Positives (TP: actual positives predicted positive), False Positives (FP: actual negatives predicted positive), False Negatives (FN: actual positives predicted negative), and True Negatives (TN: actual negatives predicted negative).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q014",
+    "question": "How are accuracy, precision, and recall mathematically defined?",
+    "topic": "Model Evaluation",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "google_mlcc_accuracy_precision_recall.txt",
+      "cs229_evaluation_metrics.pdf"
+    ],
+    "reference_answer": "Accuracy = (TP + TN) / (TP + TN + FP + FN); Precision = TP / (TP + FP); and Recall (TPR) = TP / (TP + FN).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q015",
+    "question": "What is the basic principle behind K-Nearest Neighbors (KNN)?",
+    "topic": "K-Nearest Neighbors",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "sklearn_nearest_neighbors.txt"
+    ],
+    "reference_answer": "Nearest neighbor methods find a predefined number (k) of training samples closest in distance (commonly Euclidean distance) to a new query point and predict its label from those nearest neighbors.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q016",
+    "question": "What is the goal of the k-means clustering algorithm?",
+    "topic": "Clustering",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_kmeans_clustering.pdf",
+      "sklearn_clustering.txt"
+    ],
+    "reference_answer": "K-means groups unlabeled data into k cohesive clusters by minimizing the within-cluster sum-of-squares (distortion), alternating between assigning each point to its nearest cluster centroid and moving each centroid to the mean of its assigned points.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q017",
+    "question": "What is a ReLU activation function in a neural network?",
+    "topic": "Neural Networks",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "reference_answer": "ReLU (Rectified Linear Unit) is a non-linear activation function defined as ReLU(t) = max(t, 0), which outputs t when t is positive and 0 otherwise.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q018",
+    "question": "What is Principal Components Analysis (PCA) used for?",
+    "topic": "Feature Engineering",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_pca_unsupervised.pdf"
+    ],
+    "reference_answer": "PCA is an unsupervised dimensionality reduction algorithm that projects high-dimensional data onto a lower-dimensional orthogonal subspace (the top k eigenvectors of the covariance matrix) that preserves as much data variance as possible.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q019",
+    "question": "What does scikit-learn's StandardScaler do during data preprocessing?",
+    "topic": "Data Preprocessing",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "sklearn_preprocessing.txt"
+    ],
+    "reference_answer": "StandardScaler centers each feature by removing its mean and scales non-constant features by dividing by their standard deviation, giving features zero mean and unit variance.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q020",
+    "question": "What are support vectors in a Support Vector Machine?",
+    "topic": "Support Vector Machines",
+    "difficulty": "easy",
+    "expected_source_documents": [
+      "cs229_support_vector_machines.pdf"
+    ],
+    "reference_answer": "Support vectors are the training examples closest to the separating hyperplane (with non-zero dual Lagrange multipliers alpha_i > 0 and functional margin equal to 1) that lie on the margin boundaries and determine the optimal decision boundary.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q021",
+    "question": "How do batch gradient descent and stochastic gradient descent differ in linear regression?",
+    "topic": "Gradient Descent",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "Batch gradient descent scans through all n training examples before performing a single parameter update, whereas stochastic gradient descent updates parameters immediately after each individual training example, making progress faster on large datasets while oscillating near the minimum.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q022",
+    "question": "What is the probabilistic interpretation of ordinary least squares linear regression?",
+    "topic": "Linear Regression",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_supervised_learning_linear_regression.pdf"
+    ],
+    "reference_answer": "Assuming target values equal theta^T x^(i) plus i.i.d. zero-mean Gaussian noise N(0, sigma^2), maximizing the log-likelihood of the parameters theta is mathematically equivalent to minimizing the least-squares cost function J(theta).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q023",
+    "question": "Why are discriminative models like logistic regression often preferred over Gaussian Discriminant Analysis (GDA) on non-Gaussian data?",
+    "topic": "Classification",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_generative_learning_algorithms.pdf"
+    ],
+    "reference_answer": "GDA makes stronger modeling assumptions (multivariate Gaussian class-conditional features with shared covariance), which makes it more data-efficient when Gaussian assumptions hold, whereas logistic regression makes weaker assumptions and is more robust on non-Gaussian data.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q024",
+    "question": "What problem does Laplace smoothing solve in Naive Bayes classification?",
+    "topic": "Classification",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_generative_learning_algorithms.pdf"
+    ],
+    "reference_answer": "Without smoothing, an unseen feature or word at test time has a maximum-likelihood probability estimate of zero, turning the Naive Bayes product into 0/0. Laplace smoothing adds 1 to numerators and k (or |V|) to denominators so no probability estimate is zero.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q025",
+    "question": "What is the difference between functional margin and geometric margin in SVMs?",
+    "topic": "Support Vector Machines",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_support_vector_machines.pdf"
+    ],
+    "reference_answer": "Functional margin y^(i)(w^T x^(i) + b) scales arbitrarily if w and b are multiplied by a constant, whereas geometric margin divides by ||w|| so it equals the true Euclidean distance from the training point to the decision boundary and is invariant to parameter rescaling.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q026",
+    "question": "How does k-fold cross-validation work and why does it avoid wasting data compared to a fixed validation split?",
+    "topic": "Cross Validation",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_regularization_model_selection.pdf",
+      "sklearn_cross_validation.txt"
+    ],
+    "reference_answer": "In k-fold cross-validation, the training set is split into k disjoint folds; each fold serves once as validation data while the remaining k-1 folds train the model, and scores are averaged across folds. This avoids permanently holding out a large validation split when data is scarce.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q027",
+    "question": "What is the difference between wrapper feature selection and filter feature selection?",
+    "topic": "Feature Engineering",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_regularization_model_selection.pdf"
+    ],
+    "reference_answer": "Wrapper methods (such as forward or backward search) repeatedly train and cross-validate the learning algorithm on candidate feature subsets, which is accurate but computationally expensive. Filter methods are cheaper heuristics that score each feature independently (e.g., via correlation or mutual information) and keep the top k.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q028",
+    "question": "How does L2 regularization affect bias and variance in linear regression?",
+    "topic": "Regularization",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_bias_variance_overfitting.pdf"
+    ],
+    "reference_answer": "Increasing the L2 regularization parameter lambda shrinks the estimator's coefficients toward zero, which introduces/increases Bias while reducing the estimator's Variance, creating a bias-variance tradeoff optimized via cross-validation.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q029",
+    "question": "How can you diagnose high bias versus high variance using training and cross-validation error?",
+    "topic": "Overfitting and Underfitting",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_bias_variance_overfitting.pdf",
+      "google_mlcc_overfitting.txt"
+    ],
+    "reference_answer": "High training error indicates high bias (underfitting). A low training error paired with a large gap to high cross-validation/validation error indicates high variance (overfitting).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q030",
+    "question": "Why are non-linear activation functions essential in multi-layer neural networks?",
+    "topic": "Neural Networks",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "reference_answer": "Without non-linear activations (if sigma(z) = z), stacking linear layers collapses into a single linear transformation W~ = W^[2]W^[1], reducing the multi-layer network to ordinary linear regression and losing its ability to model non-linear relationships.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q031",
+    "question": "What is greedy splitting in decision tree learning and what impurity losses are commonly used?",
+    "topic": "Decision Trees",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_decision_trees.pdf"
+    ],
+    "reference_answer": "Checking all possible feature splits in every order is computationally intractable, so decision trees split greedily by choosing the feature threshold that maximizes loss reduction at each node. Common losses include cross-entropy loss, Gini impurity (scikit-learn's default), and least-squares loss for regression.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q032",
+    "question": "How do Random Forests improve upon standard bagged decision trees?",
+    "topic": "Random Forest",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_ensembling_random_forest.pdf",
+      "cs229_decision_trees.pdf"
+    ],
+    "reference_answer": "Bagged trees remain pairwise correlated (leaving an irreducible rho * sigma^2 variance term). Random Forests decorrelate trees by considering only a random subset of k < m features at each split (in addition to bootstrap sampling), further reducing ensemble variance without increasing bias.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q033",
+    "question": "What is the key difference between bagging and boosting in ensemble learning?",
+    "topic": "Random Forest",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_ensembling_random_forest.pdf",
+      "cs229_decision_trees.pdf"
+    ],
+    "reference_answer": "Bagging trains independent trees in parallel on bootstrap samples with replacement and averages/votes them to lower variance, whereas boosting grows weak learners sequentially without bootstrap sampling, fitting each new tree to reweighted hard examples or previous residuals.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q034",
+    "question": "Why can k-means converge to a suboptimal clustering, and how is this mitigated in practice?",
+    "topic": "Clustering",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_kmeans_clustering.pdf"
+    ],
+    "reference_answer": "Because the k-means distortion function J(c, mu) is non-convex, coordinate descent can get stuck in local optima. In practice, k-means is run multiple times with different random initial centroids and the clustering with the lowest distortion is selected.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q035",
+    "question": "Why is accuracy misleading on heavily imbalanced datasets, and which metrics are preferred?",
+    "topic": "Model Evaluation",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "google_mlcc_accuracy_precision_recall.txt",
+      "cs229_evaluation_metrics.pdf"
+    ],
+    "reference_answer": "If a positive class appears only 1% of the time, a trivial model predicting negative 100% of the time gets 99% accuracy while being useless. Under class imbalance, metrics such as Recall, Precision, F1-score, and AUPRC are much more informative than accuracy.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q036",
+    "question": "What is the tradeoff between precision and recall when changing the classification threshold?",
+    "topic": "Model Evaluation",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "google_mlcc_accuracy_precision_recall.txt",
+      "google_mlcc_thresholding_confusion_matrix.txt",
+      "cs229_evaluation_metrics.pdf"
+    ],
+    "reference_answer": "Increasing the threshold reduces false positives (improving precision) while increasing false negatives (lowering recall). Decreasing the threshold captures more positives (improving recall) at the cost of more false positives (lowering precision), creating an inverse relationship.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q037",
+    "question": "Why should data standardization or scaling in scikit-learn be fit only on the training set?",
+    "topic": "Data Preprocessing",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "sklearn_preprocessing.txt",
+      "google_mlcc_dividing_datasets.txt"
+    ],
+    "reference_answer": "Fitting the scaler on the training set computes mean and scale statistics strictly from training data so the same transformation can be applied consistently to test/validation data without leaking test set information.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q038",
+    "question": "What are MinMaxScaler and MaxAbsScaler used for in scikit-learn preprocessing?",
+    "topic": "Data Preprocessing",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "sklearn_preprocessing.txt"
+    ],
+    "reference_answer": "MinMaxScaler scales features into a specified range such as [0, 1], which is robust to very small feature standard deviations and preserves zeros in sparse data. MaxAbsScaler divides each feature by its maximum absolute value to scale data into [-1, 1] for zero-centered or sparse data.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q039",
+    "question": "What is VarianceThreshold and how does univariate feature selection work in scikit-learn?",
+    "topic": "Feature Engineering",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "sklearn_feature_selection.txt"
+    ],
+    "reference_answer": "VarianceThreshold removes features whose variance falls below a threshold (by default zero-variance constant features). Univariate feature selection (such as SelectKBest or SelectPercentile) scores each feature individually using statistical tests like f_classif, chi2, or mutual_info_classif and keeps the top-scoring features.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q040",
+    "question": "Why is normalizing features to zero mean and unit variance important before running PCA?",
+    "topic": "Feature Engineering",
+    "difficulty": "medium",
+    "expected_source_documents": [
+      "cs229_pca_unsupervised.pdf"
+    ],
+    "reference_answer": "Features measured on different scales (for example, car speed in mph versus number of seats) would otherwise cause large-scale attributes to dominate the variance; normalizing each feature to mean 0 and variance 1 ensures all attributes are treated on a comparable scale.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q041",
+    "question": "How does the kernel trick allow Support Vector Machines to operate in very high-dimensional feature spaces efficiently?",
+    "topic": "Support Vector Machines",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_support_vector_machines.pdf"
+    ],
+    "reference_answer": "In the SVM dual formulation, both training and prediction depend only on pairwise inner products <phi(x^(i)), phi(x^(j))>. By defining a valid Mercer kernel K(x, z) = <phi(x), phi(z)> (such as a polynomial or Gaussian kernel), the SVM computes inner products in O(d) time without ever explicitly computing or storing high- or infinite-dimensional feature vectors.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q042",
+    "question": "What are the three components of the squared-error MSE decomposition in prediction, and why does irreducible error appear only in prediction?",
+    "topic": "Overfitting and Underfitting",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_bias_variance_overfitting.pdf"
+    ],
+    "reference_answer": "The prediction MSE decomposes into Irreducible error (tau^2) + Bias^2 + Variance. Irreducible error arises from label noise epsilon in the unseen test example itself (which does not exist in statistical parameter inference), whereas training data noise drives the Variance term.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q043",
+    "question": "How does Bayesian MAP estimation with a Gaussian prior theta ~ N(0, tau^2 I) relate to reducing overfitting?",
+    "topic": "Regularization",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_regularization_model_selection.pdf"
+    ],
+    "reference_answer": "Unlike frequentist MLE, Bayesian MAP maximizes the likelihood multiplied by the prior p(theta). Using a zero-mean Gaussian prior N(0, tau^2 I) pulls fitted parameters toward zero so theta_MAP has a smaller norm than theta_MLE, making the model less susceptible to overfitting even when d >> n.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q044",
+    "question": "How does Vapnik-Chervonenkis (VC) dimension relate model complexity to required training sample size?",
+    "topic": "Machine Learning Fundamentals",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_learning_theory.pdf"
+    ],
+    "reference_answer": "VC(H) is the size of the largest set of points that hypothesis class H can shatter. By Vapnik's theorem, for uniform convergence of empirical risk to generalization error within gamma with probability 1 - delta, the required sample size m scales roughly linearly with VC(H) (and thus roughly linearly with the number of model parameters).",
+    "answerable": true
+  },
+  {
+    "question_id": "Q045",
+    "question": "How does backpropagation compute gradients efficiently across a multi-layer neural network in O(N) time?",
+    "topic": "Neural Networks",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "reference_answer": "Backpropagation runs a forward pass storing intermediate activations a^[k] and pre-activations z^[k], then applies the chain rule backward from k = r down to 1 by propagating error terms delta^[k] = (W^[k+1]^T delta^[k+1]) * ReLU'(z^[k]) and computing dJ/dW^[k] = delta^[k] a^[k-1]^T in time proportional to circuit size N.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q046",
+    "question": "How do you compare inductive and transductive clustering algorithms in scikit-learn, and which methods support each?",
+    "topic": "Clustering",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "sklearn_clustering.txt"
+    ],
+    "reference_answer": "Inductive clustering methods (such as K-Means, Affinity propagation, Mean-shift, Gaussian mixtures, BIRCH, and Bisecting K-Means) can generalize to new unseen data, whereas transductive methods (such as Spectral clustering, Ward/Agglomerative hierarchical clustering, DBSCAN, HDBSCAN, and OPTICS) are not designed to assign clusters to new unseen points.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q047",
+    "question": "How do BallTree, KDTree, and brute-force search compare in scikit-learn's NearestNeighbors, and what happens on distance ties?",
+    "topic": "K-Nearest Neighbors",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "sklearn_nearest_neighbors.txt"
+    ],
+    "reference_answer": "NearestNeighbors wraps 'brute', 'kd_tree', and 'ball_tree' indexing structures (selected automatically via 'auto'), supporting diverse distance metrics on dense/sparse inputs. If neighbor k and k+1 have identical distances but different labels, the classification result depends on the ordering of the training data.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q048",
+    "question": "How do AUROC, AUPRC, Log-Loss, and Brier Score behave differently under class imbalance and calibration checks?",
+    "topic": "Model Evaluation",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "cs229_evaluation_metrics.pdf",
+      "sklearn_model_evaluation.txt"
+    ],
+    "reference_answer": "Under heavy class imbalance, accuracy < AUROC < AUPRC in robustness because AUROC can stay high when many negatives are scored low, whereas AUPRC focuses on precision vs. recall. AUROC and AUPRC depend only on ranking, whereas Log-Loss and Brier Score are strictly proper scoring rules that measure probability calibration and penalize overconfident errors.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q049",
+    "question": "How does Recursive Feature Elimination with Cross-Validation (RFECV) automate feature selection?",
+    "topic": "Feature Engineering",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "sklearn_feature_selection.txt"
+    ],
+    "reference_answer": "RFE trains an external estimator, ranks feature importances via coef_ or feature_importances_, and recursively prunes the least important features. RFECV wraps this inside a cross-validation loop (cv) using a scorer and automatically selects the feature count that maximizes the mean cross-validation score.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q050",
+    "question": "How can test sets leak information or 'wear out' during iterative ML development, and how do cross-validation and dataset refreshing address this?",
+    "topic": "Cross Validation",
+    "difficulty": "hard",
+    "expected_source_documents": [
+      "google_mlcc_dividing_datasets.txt",
+      "sklearn_cross_validation.txt"
+    ],
+    "reference_answer": "Repeatedly tuning hyperparameters or features using test-set feedback causes the model to implicitly fit test-set peculiarities ('teaching to the test'), leaking information and invalidating generalization metrics. Separating a validation set or using k-fold cross-validation on the training split prevents test leakage, while collecting fresh data counters validation/test set wear-out and removing train/test duplicates avoids inflated accuracy.",
+    "answerable": true
+  },
+  {
+    "question_id": "Q051",
+    "question": "How does Rotary Position Embedding (RoPE) encode token positions in Transformer self-attention?",
+    "topic": "Unanswerable / Out of Scope",
+    "difficulty": "hard",
+    "expected_source_documents": [],
+    "reference_answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "answerable": false
+  },
+  {
+    "question_id": "Q052",
+    "question": "What are the exact hyperparameters for 4-bit NormalFloat (NF4) double quantization in QLoRA?",
+    "topic": "Unanswerable / Out of Scope",
+    "difficulty": "hard",
+    "expected_source_documents": [],
+    "reference_answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "answerable": false
+  },
+  {
+    "question_id": "Q053",
+    "question": "How does Kubernetes Horizontal Pod Autoscaler calculate replica counts from custom Prometheus metrics?",
+    "topic": "Unanswerable / Out of Scope",
+    "difficulty": "medium",
+    "expected_source_documents": [],
+    "reference_answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "answerable": false
+  },
+  {
+    "question_id": "Q054",
+    "question": "What is the exact loss formula for Denoising Diffusion Probabilistic Models (DDPM) noise schedules?",
+    "topic": "Unanswerable / Out of Scope",
+    "difficulty": "hard",
+    "expected_source_documents": [],
+    "reference_answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "answerable": false
+  },
+  {
+    "question_id": "Q055",
+    "question": "How do you configure PostgreSQL pgvector HNSW ef_search parameters for disk-backed tables?",
+    "topic": "Unanswerable / Out of Scope",
+    "difficulty": "medium",
+    "expected_source_documents": [],
+    "reference_answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "answerable": false
+  }
+]

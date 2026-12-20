@@ -1,0 +1,694 @@
+{
+  "run_id": "run_20261219T182012Z_7a1851",
+  "timestamp_utc": "2026-12-19T18:20:12.362636+00:00",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "comparisons": [
+    {
+      "top_k": 1,
+      "total_questions": 55,
+      "answerable_evaluated": 50,
+      "unanswerable_separated": 5,
+      "successful_queries": 39,
+      "hit_at_1": 0.78,
+      "hit_at_3": 0.78,
+      "hit_at_5": 0.78,
+      "hit_rate": 0.78,
+      "mrr": 0.78,
+      "avg_retrieval_latency_ms": 32.9158,
+      "min_retrieval_latency_ms": 13.055,
+      "max_retrieval_latency_ms": 53.704,
+      "topic_breakdown": {
+        "Classification": {
+          "count": 4,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.75,
+          "hit_at_5": 0.75,
+          "hit_rate": 0.75,
+          "mrr": 0.75,
+          "avg_latency_ms": 35.0388
+        },
+        "Clustering": {
+          "count": 3,
+          "hit_at_1": 0.6667,
+          "hit_at_3": 0.6667,
+          "hit_at_5": 0.6667,
+          "hit_rate": 0.6667,
+          "mrr": 0.6667,
+          "avg_latency_ms": 29.1267
+        },
+        "Cross Validation": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 28.3145
+        },
+        "Data Preprocessing": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 37.0087
+        },
+        "Decision Trees": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 35.024
+        },
+        "Feature Engineering": {
+          "count": 5,
+          "hit_at_1": 0.6,
+          "hit_at_3": 0.6,
+          "hit_at_5": 0.6,
+          "hit_rate": 0.6,
+          "mrr": 0.6,
+          "avg_latency_ms": 30.9392
+        },
+        "Gradient Descent": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "avg_latency_ms": 33.622
+        },
+        "K-Nearest Neighbors": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 27.8095
+        },
+        "Linear Regression": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 0.5,
+          "hit_at_5": 0.5,
+          "hit_rate": 0.5,
+          "mrr": 0.5,
+          "avg_latency_ms": 33.3015
+        },
+        "Logistic Regression": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.0,
+          "hit_at_5": 0.0,
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "avg_latency_ms": 35.087
+        },
+        "Machine Learning Fundamentals": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 38.1865
+        },
+        "Model Evaluation": {
+          "count": 5,
+          "hit_at_1": 0.4,
+          "hit_at_3": 0.4,
+          "hit_at_5": 0.4,
+          "hit_rate": 0.4,
+          "mrr": 0.4,
+          "avg_latency_ms": 31.338
+        },
+        "Neural Networks": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 25.6747
+        },
+        "Overfitting and Underfitting": {
+          "count": 4,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 39.323
+        },
+        "Random Forest": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 35.8145
+        },
+        "Regularization": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 0.5,
+          "hit_at_5": 0.5,
+          "hit_rate": 0.5,
+          "mrr": 0.5,
+          "avg_latency_ms": 28.662
+        },
+        "Supervised Learning": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 37.4473
+        },
+        "Support Vector Machines": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 28.4473
+        },
+        "Train-Test Split": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 41.014
+        },
+        "Unsupervised Learning": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 34.919
+        }
+      },
+      "difficulty_breakdown": {
+        "easy": {
+          "count": 20,
+          "hit_at_1": 0.8,
+          "hit_at_3": 0.8,
+          "hit_at_5": 0.8,
+          "hit_rate": 0.8,
+          "mrr": 0.8
+        },
+        "hard": {
+          "count": 10,
+          "hit_at_1": 0.9,
+          "hit_at_3": 0.9,
+          "hit_at_5": 0.9,
+          "hit_rate": 0.9,
+          "mrr": 0.9
+        },
+        "medium": {
+          "count": 20,
+          "hit_at_1": 0.7,
+          "hit_at_3": 0.7,
+          "hit_at_5": 0.7,
+          "hit_rate": 0.7,
+          "mrr": 0.7
+        }
+      },
+      "unanswerable_summary": {
+        "count": 5,
+        "avg_top_similarity_score": 0.3025,
+        "max_top_similarity_score": 0.387,
+        "avg_retrieval_latency_ms": 14.451
+      }
+    },
+    {
+      "top_k": 3,
+      "total_questions": 55,
+      "answerable_evaluated": 50,
+      "unanswerable_separated": 5,
+      "successful_queries": 47,
+      "hit_at_1": 0.78,
+      "hit_at_3": 0.94,
+      "hit_at_5": 0.94,
+      "hit_rate": 0.94,
+      "mrr": 0.85,
+      "avg_retrieval_latency_ms": 15.3241,
+      "min_retrieval_latency_ms": 10.084,
+      "max_retrieval_latency_ms": 25.284,
+      "topic_breakdown": {
+        "Classification": {
+          "count": 4,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.75,
+          "hit_at_5": 0.75,
+          "hit_rate": 0.75,
+          "mrr": 0.75,
+          "avg_latency_ms": 14.2845
+        },
+        "Clustering": {
+          "count": 3,
+          "hit_at_1": 0.6667,
+          "hit_at_3": 0.6667,
+          "hit_at_5": 0.6667,
+          "hit_rate": 0.6667,
+          "mrr": 0.6667,
+          "avg_latency_ms": 15.6457
+        },
+        "Cross Validation": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 19.7675
+        },
+        "Data Preprocessing": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.0707
+        },
+        "Decision Trees": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 17.758
+        },
+        "Feature Engineering": {
+          "count": 5,
+          "hit_at_1": 0.6,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.7667,
+          "avg_latency_ms": 17.342
+        },
+        "Gradient Descent": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "avg_latency_ms": 10.772
+        },
+        "K-Nearest Neighbors": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 13.963
+        },
+        "Linear Regression": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.6667,
+          "avg_latency_ms": 11.4275
+        },
+        "Logistic Regression": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "avg_latency_ms": 14.469
+        },
+        "Machine Learning Fundamentals": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.0335
+        },
+        "Model Evaluation": {
+          "count": 5,
+          "hit_at_1": 0.4,
+          "hit_at_3": 0.8,
+          "hit_at_5": 0.8,
+          "hit_rate": 0.8,
+          "mrr": 0.6,
+          "avg_latency_ms": 16.6824
+        },
+        "Neural Networks": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.675
+        },
+        "Overfitting and Underfitting": {
+          "count": 4,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 16.1032
+        },
+        "Random Forest": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 16.3985
+        },
+        "Regularization": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.6667,
+          "avg_latency_ms": 14.4175
+        },
+        "Supervised Learning": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 11.221
+        },
+        "Support Vector Machines": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 16.047
+        },
+        "Train-Test Split": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 16.263
+        },
+        "Unsupervised Learning": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 12.279
+        }
+      },
+      "difficulty_breakdown": {
+        "easy": {
+          "count": 20,
+          "hit_at_1": 0.8,
+          "hit_at_3": 0.9,
+          "hit_at_5": 0.9,
+          "hit_rate": 0.9,
+          "mrr": 0.85
+        },
+        "hard": {
+          "count": 10,
+          "hit_at_1": 0.9,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.9333
+        },
+        "medium": {
+          "count": 20,
+          "hit_at_1": 0.7,
+          "hit_at_3": 0.95,
+          "hit_at_5": 0.95,
+          "hit_rate": 0.95,
+          "mrr": 0.8083
+        }
+      },
+      "unanswerable_summary": {
+        "count": 5,
+        "avg_top_similarity_score": 0.3025,
+        "max_top_similarity_score": 0.387,
+        "avg_retrieval_latency_ms": 17.354
+      }
+    },
+    {
+      "top_k": 5,
+      "total_questions": 55,
+      "answerable_evaluated": 50,
+      "unanswerable_separated": 5,
+      "successful_queries": 49,
+      "hit_at_1": 0.78,
+      "hit_at_3": 0.94,
+      "hit_at_5": 0.98,
+      "hit_rate": 0.98,
+      "mrr": 0.86,
+      "avg_retrieval_latency_ms": 16.716,
+      "min_retrieval_latency_ms": 10.255,
+      "max_retrieval_latency_ms": 68.449,
+      "topic_breakdown": {
+        "Classification": {
+          "count": 4,
+          "hit_at_1": 0.75,
+          "hit_at_3": 0.75,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.8125,
+          "avg_latency_ms": 16.4043
+        },
+        "Clustering": {
+          "count": 3,
+          "hit_at_1": 0.6667,
+          "hit_at_3": 0.6667,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.75,
+          "avg_latency_ms": 15.078
+        },
+        "Cross Validation": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 41.68
+        },
+        "Data Preprocessing": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 17.606
+        },
+        "Decision Trees": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.732
+        },
+        "Feature Engineering": {
+          "count": 5,
+          "hit_at_1": 0.6,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.7667,
+          "avg_latency_ms": 16.6182
+        },
+        "Gradient Descent": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "avg_latency_ms": 20.354
+        },
+        "K-Nearest Neighbors": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.595
+        },
+        "Linear Regression": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.6667,
+          "avg_latency_ms": 16.1225
+        },
+        "Logistic Regression": {
+          "count": 1,
+          "hit_at_1": 0.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "avg_latency_ms": 14.496
+        },
+        "Machine Learning Fundamentals": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 18.18
+        },
+        "Model Evaluation": {
+          "count": 5,
+          "hit_at_1": 0.4,
+          "hit_at_3": 0.8,
+          "hit_at_5": 0.8,
+          "hit_rate": 0.8,
+          "mrr": 0.6,
+          "avg_latency_ms": 14.0586
+        },
+        "Neural Networks": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 13.4887
+        },
+        "Overfitting and Underfitting": {
+          "count": 4,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 15.3172
+        },
+        "Random Forest": {
+          "count": 2,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 11.6275
+        },
+        "Regularization": {
+          "count": 2,
+          "hit_at_1": 0.5,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.6667,
+          "avg_latency_ms": 14.5065
+        },
+        "Supervised Learning": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 17.4
+        },
+        "Support Vector Machines": {
+          "count": 3,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 17.944
+        },
+        "Train-Test Split": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 14.721
+        },
+        "Unsupervised Learning": {
+          "count": 1,
+          "hit_at_1": 1.0,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "avg_latency_ms": 10.255
+        }
+      },
+      "difficulty_breakdown": {
+        "easy": {
+          "count": 20,
+          "hit_at_1": 0.8,
+          "hit_at_3": 0.9,
+          "hit_at_5": 0.95,
+          "hit_rate": 0.95,
+          "mrr": 0.8625
+        },
+        "hard": {
+          "count": 10,
+          "hit_at_1": 0.9,
+          "hit_at_3": 1.0,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.9333
+        },
+        "medium": {
+          "count": 20,
+          "hit_at_1": 0.7,
+          "hit_at_3": 0.95,
+          "hit_at_5": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.8208
+        }
+      },
+      "unanswerable_summary": {
+        "count": 5,
+        "avg_top_similarity_score": 0.3025,
+        "max_top_similarity_score": 0.387,
+        "avg_retrieval_latency_ms": 14.6168
+      }
+    }
+  ]
+}

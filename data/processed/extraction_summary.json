@@ -1,0 +1,230 @@
+{
+  "total_metadata_records": 24,
+  "processed_count": 24,
+  "pdf_count": 12,
+  "txt_count": 12,
+  "error_count": 0,
+  "total_characters": 614078,
+  "total_words": 104070,
+  "total_pdf_pages": 226,
+  "total_pdf_pages_with_text": 223,
+  "per_document_stats": [
+    {
+      "doc_id": "doc_01",
+      "filename": "cs229_supervised_learning_linear_regression.pdf",
+      "format": "pdf",
+      "char_count": 44570,
+      "word_count": 8317,
+      "total_pages": 28,
+      "pages_with_text": 28
+    },
+    {
+      "doc_id": "doc_02",
+      "filename": "cs229_generative_learning_algorithms.pdf",
+      "format": "pdf",
+      "char_count": 25146,
+      "word_count": 4694,
+      "total_pages": 14,
+      "pages_with_text": 14
+    },
+    {
+      "doc_id": "doc_03",
+      "filename": "cs229_support_vector_machines.pdf",
+      "format": "pdf",
+      "char_count": 49322,
+      "word_count": 9219,
+      "total_pages": 30,
+      "pages_with_text": 30
+    },
+    {
+      "doc_id": "doc_04",
+      "filename": "cs229_learning_theory.pdf",
+      "format": "pdf",
+      "char_count": 20572,
+      "word_count": 3836,
+      "total_pages": 11,
+      "pages_with_text": 11
+    },
+    {
+      "doc_id": "doc_05",
+      "filename": "cs229_regularization_model_selection.pdf",
+      "format": "pdf",
+      "char_count": 15177,
+      "word_count": 2662,
+      "total_pages": 8,
+      "pages_with_text": 8
+    },
+    {
+      "doc_id": "doc_06",
+      "filename": "cs229_bias_variance_overfitting.pdf",
+      "format": "pdf",
+      "char_count": 14323,
+      "word_count": 2747,
+      "total_pages": 9,
+      "pages_with_text": 9
+    },
+    {
+      "doc_id": "doc_07",
+      "filename": "cs229_deep_learning_neural_networks.pdf",
+      "format": "pdf",
+      "char_count": 32954,
+      "word_count": 6001,
+      "total_pages": 21,
+      "pages_with_text": 21
+    },
+    {
+      "doc_id": "doc_08",
+      "filename": "cs229_decision_trees.pdf",
+      "format": "pdf",
+      "char_count": 2888,
+      "word_count": 503,
+      "total_pages": 20,
+      "pages_with_text": 17
+    },
+    {
+      "doc_id": "doc_09",
+      "filename": "cs229_ensembling_random_forest.pdf",
+      "format": "pdf",
+      "char_count": 9994,
+      "word_count": 1456,
+      "total_pages": 38,
+      "pages_with_text": 38
+    },
+    {
+      "doc_id": "doc_10",
+      "filename": "cs229_kmeans_clustering.pdf",
+      "format": "pdf",
+      "char_count": 3398,
+      "word_count": 593,
+      "total_pages": 3,
+      "pages_with_text": 3
+    },
+    {
+      "doc_id": "doc_11",
+      "filename": "cs229_pca_unsupervised.pdf",
+      "format": "pdf",
+      "char_count": 9077,
+      "word_count": 1606,
+      "total_pages": 6,
+      "pages_with_text": 6
+    },
+    {
+      "doc_id": "doc_12",
+      "filename": "cs229_evaluation_metrics.pdf",
+      "format": "pdf",
+      "char_count": 8745,
+      "word_count": 1574,
+      "total_pages": 38,
+      "pages_with_text": 38
+    },
+    {
+      "doc_id": "doc_13",
+      "filename": "google_intro_what_is_ml.txt",
+      "format": "txt",
+      "char_count": 10528,
+      "word_count": 1660,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_14",
+      "filename": "google_intro_supervised_learning.txt",
+      "format": "txt",
+      "char_count": 8117,
+      "word_count": 1307,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_15",
+      "filename": "google_mlcc_dividing_datasets.txt",
+      "format": "txt",
+      "char_count": 8743,
+      "word_count": 1438,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_16",
+      "filename": "google_mlcc_overfitting.txt",
+      "format": "txt",
+      "char_count": 8641,
+      "word_count": 1390,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_17",
+      "filename": "google_mlcc_thresholding_confusion_matrix.txt",
+      "format": "txt",
+      "char_count": 7070,
+      "word_count": 1158,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_18",
+      "filename": "google_mlcc_accuracy_precision_recall.txt",
+      "format": "txt",
+      "char_count": 9757,
+      "word_count": 1503,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_19",
+      "filename": "sklearn_nearest_neighbors.txt",
+      "format": "txt",
+      "char_count": 32130,
+      "word_count": 4995,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_20",
+      "filename": "sklearn_clustering.txt",
+      "format": "txt",
+      "char_count": 79273,
+      "word_count": 12343,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_21",
+      "filename": "sklearn_preprocessing.txt",
+      "format": "txt",
+      "char_count": 47824,
+      "word_count": 7919,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_22",
+      "filename": "sklearn_feature_selection.txt",
+      "format": "txt",
+      "char_count": 12631,
+      "word_count": 1988,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_23",
+      "filename": "sklearn_cross_validation.txt",
+      "format": "txt",
+      "char_count": 36923,
+      "word_count": 6599,
+      "total_pages": null,
+      "pages_with_text": null
+    },
+    {
+      "doc_id": "doc_24",
+      "filename": "sklearn_model_evaluation.txt",
+      "format": "txt",
+      "char_count": 116275,
+      "word_count": 18562,
+      "total_pages": null,
+      "pages_with_text": null
+    }
+  ],
+  "errors": []
+}

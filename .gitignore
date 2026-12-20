@@ -1,0 +1,34 @@
+# Python environments and caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables, Streamlit secrets, and API keys (keep safe templates)
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.log
+*.bak
+
+# Large local HuggingFace caches and model weights (keep persisted FAISS index for deployment)
+*.bin
+*.safetensors
+*.pt
+.huggingface/
+models/
+!data/processed/faiss.index

@@ -1,0 +1,232 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is machine learning in basic terms?",
+    "answerable": true,
+    "answer": "In basic terms, machine learning (ML) is the process of training a piece of software, known as a model, to make useful predictions or generate content (such as text, images, audio, or video) from data [S1].",
+    "retrieved_sources": [
+      "google_intro_what_is_ml.txt",
+      "google_intro_supervised_learning.txt",
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "similarity_scores": [
+      0.7003,
+      0.5506,
+      0.5091,
+      0.5082,
+      0.5035
+    ],
+    "retrieval_latency_ms": 20.827,
+    "generation_latency_s": 1.6263,
+    "faithfulness_score": 1.0,
+    "supported_claims": 2,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q002",
+    "question": "What is supervised learning and what are its two most common use cases?",
+    "answerable": true,
+    "answer": "Supervised learning is a type of machine learning where models are trained using data that contains the correct answers (labeled data), allowing the system to discover connections between elements and predict outcomes for new, unseen data [S2][S3]. \n\nThe two most common use cases for supervised learning are:\n1. **Regression**: Predicting a numeric value [S1][S3].\n2. **Classification**: Predicting whether or not something belongs to a particular category [S1][S3].",
+    "retrieved_sources": [
+      "google_intro_what_is_ml.txt",
+      "google_intro_supervised_learning.txt",
+      "sklearn_nearest_neighbors.txt"
+    ],
+    "similarity_scores": [
+      0.6388,
+      0.6039,
+      0.5855,
+      0.5458,
+      0.5189
+    ],
+    "retrieval_latency_ms": 19.37,
+    "generation_latency_s": 1.0526,
+    "faithfulness_score": 1.0,
+    "supported_claims": 5,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q006",
+    "question": "What is the cost function minimized in ordinary least squares linear regression?",
+    "answerable": true,
+    "answer": "Based on the provided documents, the cost function $J(\\theta)$ minimized in ordinary least squares linear regression is defined as:\n\n$$J(\\theta) = \\frac{1}{2} \\sum_{i=1}^{n} (h_\\theta(x^{(i)}) - y^{(i)})^2$$\n\nwhich can also be written in matrix-vectorial notation as:\n\n$$J(\\theta) = \\frac{1}{2}(X\\theta - \\vec{y})^T(X\\theta - \\vec{y})$$",
+    "retrieved_sources": [
+      "cs229_supervised_learning_linear_regression.pdf",
+      "cs229_bias_variance_overfitting.pdf",
+      "cs229_support_vector_machines.pdf"
+    ],
+    "similarity_scores": [
+      0.4117,
+      0.3668,
+      0.3527,
+      0.3522,
+      0.3488
+    ],
+    "retrieval_latency_ms": 40.606,
+    "generation_latency_s": 0.9828,
+    "faithfulness_score": 1.0,
+    "supported_claims": 2,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q011",
+    "question": "What is underfitting in machine learning?",
+    "answerable": true,
+    "answer": "In machine learning, an underfit model does not even make good predictions on the training data [S1]. An underfit model is analogous to a product that does not perform well even in the lab [S1].",
+    "retrieved_sources": [
+      "google_mlcc_overfitting.txt",
+      "sklearn_cross_validation.txt",
+      "cs229_learning_theory.pdf",
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "similarity_scores": [
+      0.626,
+      0.5453,
+      0.4763,
+      0.4096,
+      0.4086
+    ],
+    "retrieval_latency_ms": 25.027,
+    "generation_latency_s": 0.8941,
+    "faithfulness_score": 1.0,
+    "supported_claims": 2,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q016",
+    "question": "What is the goal of the k-means clustering algorithm?",
+    "answerable": true,
+    "answer": "The goal of the k-means clustering algorithm is to group unlabeled data into a specified number ($k$) of cohesive clusters [S2][S4]. Specifically, it aims to:\n- Separate samples into $n$ groups of equal variance by minimizing a criterion known as inertia or the within-cluster sum-of-squares (also referred to as the distortion function $J$, which measures the sum of squared distances between each training example and its assigned cluster centroid) [S2][S4].\n- Choose cluster centroids that minimize this objective function [S2][S4].",
+    "retrieved_sources": [
+      "sklearn_clustering.txt",
+      "cs229_kmeans_clustering.pdf"
+    ],
+    "similarity_scores": [
+      0.6883,
+      0.6632,
+      0.6532,
+      0.6532,
+      0.5627
+    ],
+    "retrieval_latency_ms": 60.11,
+    "generation_latency_s": 2.6947,
+    "faithfulness_score": 1.0,
+    "supported_claims": 4,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q021",
+    "question": "How do batch gradient descent and stochastic gradient descent differ in linear regression?",
+    "answerable": true,
+    "answer": "Batch gradient descent and stochastic gradient descent differ in how and when they update the parameters:\n\n* **Batch Gradient Descent:** It must scan through the entire training set before taking a single step, which can be a costly operation if the number of examples ($n$) is large [S3].\n* **Stochastic Gradient Descent (SGD):** It repeatedly runs through the training set, and each time it encounters a single training example, it updates the parameters based on the gradient of the error with respect to that single training example only [S3]. Because of this, SGD can start making progress right away and continues to make progress with each example it looks at [S3]. \n\nAdditionally, stochastic gradient descent often gets the parameters $\\theta$ close to the minimum much faster than batch gradient descent, though it may never strictly \"converge\" to the minimum; instead, the parameters $\\theta$ will keep oscillating around the minimum of $J(\\theta)$ [S2][S3].",
+    "retrieved_sources": [
+      "cs229_deep_learning_neural_networks.pdf",
+      "cs229_supervised_learning_linear_regression.pdf",
+      "cs229_support_vector_machines.pdf",
+      "cs229_bias_variance_overfitting.pdf"
+    ],
+    "similarity_scores": [
+      0.5485,
+      0.525,
+      0.5238,
+      0.4674,
+      0.3911
+    ],
+    "retrieval_latency_ms": 23.903,
+    "generation_latency_s": 1.5956,
+    "faithfulness_score": 1.0,
+    "supported_claims": 8,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q026",
+    "question": "How does k-fold cross-validation work and why does it avoid wasting data compared to a fixed validation split?",
+    "answerable": true,
+    "answer": "**How $k$-fold cross-validation works:**\nIn $k$-fold cross-validation, the training set is split into $k$ smaller, disjoint sets (or folds) [S1][S5]. The procedure is performed for each of the $k$ folds by training a model using $k-1$ of the folds as training data, and then validating (testing) the resulting model on the remaining single fold to compute a performance measure [S1][S5]. This loop is repeated so that each of the $k$ folds serves as the validation set once, and the final performance measure or estimated generalization error reported by $k$-fold cross-validation is the average of the values computed across all $k$ iterations [S1][S5].\n\n**Why it avoids wasting data compared to a fixed validation split:**\nA fixed validation split (or hold-out cross-validation) typically sets aside a significant portion of the data (such as 30%) solely for validation, meaning the models are only ever trained on the remaining 70% of the data [S5]. In contrast, $k$-fold cross-validation holds out a much smaller fraction of data at a time (1/$k$, such as 10% when $k=10$, or even leave-one-out where a single example is held out) [S2][S5]. Because each model is trained on almost all of the data ($k-1$ folds combined) across the iterations, it avoids wasting too much data, which is a major advantage for problems where data is scarce or limited [S1][S2][S5].",
+    "retrieved_sources": [
+      "sklearn_cross_validation.txt",
+      "cs229_regularization_model_selection.pdf"
+    ],
+    "similarity_scores": [
+      0.6513,
+      0.6066,
+      0.5968,
+      0.5831,
+      0.5602
+    ],
+    "retrieval_latency_ms": 25.454,
+    "generation_latency_s": 2.1936,
+    "faithfulness_score": 1.0,
+    "supported_claims": 6,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q031",
+    "question": "What is greedy splitting in decision tree learning and what impurity losses are commonly used?",
+    "answerable": true,
+    "answer": "In decision tree learning, **greedy splitting** is an approach used when deciding which attribute to split on by picking the one that maximizes the \"gain\" in the loss (where the loss of the parent region $R_p$ is higher than that of the child regions $R_1$ and $R_2$) [S1]. Greedy splitting is used because checking every possible way of splitting every single feature in every possible order would be computationally intractable; instead, it simply computes the loss for each feature you want to consider splitting on [S1].\n\nCommon impurity losses used for splitting include:\n* **Entropy loss:** Looks like cross-entropy loss, where the loss is zero if all data in a region belongs to a single class, and it is convex [S1].\n* **Gini impurity:** A common alternative that is closely related to the entropy loss and serves as the default splitting loss for many machine learning libraries like scikit-learn [S1].",
+    "retrieved_sources": [
+      "cs229_decision_trees.pdf",
+      "cs229_ensembling_random_forest.pdf",
+      "sklearn_feature_selection.txt",
+      "sklearn_cross_validation.txt"
+    ],
+    "similarity_scores": [
+      0.6617,
+      0.5077,
+      0.4577,
+      0.422,
+      0.4216
+    ],
+    "retrieval_latency_ms": 77.053,
+    "generation_latency_s": 1.6075,
+    "faithfulness_score": 1.0,
+    "supported_claims": 6,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q041",
+    "question": "How does the kernel trick allow Support Vector Machines to operate in very high-dimensional feature spaces efficiently?",
+    "answerable": true,
+    "answer": "Based on the provided documents, Support Vector Machines (and related algorithms) can efficiently learn in very high-dimensional (or even infinite-dimensional) feature spaces by writing the entire algorithm and making predictions in terms of only inner products (or kernel functions) between input feature vectors [S1][S4]. \n\nSpecifically, the kernel trick allows for efficiency because:\n* By examining the dual form of the optimization problem, the algorithm depends only on the inner products between input vectors, avoiding the need to explicitly compute or represent the high-dimensional feature vectors $\\phi(x)$ [S1][S5].\n* While calculating a high-dimensional feature mapping $\\phi(x)$ can be computationally expensive (for instance, taking $O(d^2)$ time), computing the kernel function $K(x, z)$ can be done much more efficiently (for example, in $O(d)$ time, which is linear in the dimension of the input attributes) [S5]. \n* Consequently, the algorithm never needs to explicitly represent or store vectors in the very high-dimensional feature space [S5].",
+    "retrieved_sources": [
+      "cs229_support_vector_machines.pdf",
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "similarity_scores": [
+      0.5897,
+      0.5481,
+      0.5462,
+      0.5415,
+      0.5412
+    ],
+    "retrieval_latency_ms": 21.422,
+    "generation_latency_s": 1.6867,
+    "faithfulness_score": 1.0,
+    "supported_claims": 4,
+    "unsupported_claims": 0
+  },
+  {
+    "question_id": "Q051",
+    "question": "How does Rotary Position Embedding (RoPE) encode token positions in Transformer self-attention?",
+    "answerable": false,
+    "answer": "I could not find sufficient information in the provided documents to answer this question.",
+    "retrieved_sources": [
+      "sklearn_preprocessing.txt",
+      "cs229_support_vector_machines.pdf",
+      "cs229_deep_learning_neural_networks.pdf"
+    ],
+    "similarity_scores": [
+      0.2824,
+      0.2734,
+      0.2699,
+      0.2464,
+      0.2389
+    ],
+    "retrieval_latency_ms": 58.421,
+    "generation_latency_s": 0.7933,
+    "faithfulness_score": null,
+    "supported_claims": 0,
+    "unsupported_claims": 0
+  }
+]
